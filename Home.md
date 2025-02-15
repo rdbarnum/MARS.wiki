@@ -1,6 +1,6 @@
 Welcome to the MARS wiki!
 
-[[Hardware]]
-[[Fuel]]
-[[Spaceplane]]
+[[Hardware]]\
+[[Fuel]]\
+[[Spaceplane]]\
 [[Avionics]]
