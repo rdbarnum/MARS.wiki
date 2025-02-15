@@ -1,5 +1,5 @@
 
-##Projects to Explore / Include
+## Projects to Explore / Include
 
 
 [SIDLOC](https://libre.space/projects/sidloc/) (Spacecraft Identification and Localization)\
